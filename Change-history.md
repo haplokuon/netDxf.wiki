@@ -1,4 +1,3 @@
-## Change history
 #### [2.0.3 - 2017/5/24]
 * Added AutoCad drawing database version number AC1032 = AutoCAD 2018.
 * A block that represents the dimension will be generated if, while loading a dxf, a Dimension entity is found with no associated block.
