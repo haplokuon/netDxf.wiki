@@ -1,6 +1,6 @@
 ## Change history
 
-### [2.2.0 - 2018/7/17]
+### [2.2.0 - 2018/7/21]
 * Updated "netDxf Documentation.chm".
 * Cloning dimension and leader entities will also clone the style overrides, if there are any.
 * Cloning an associative hatch will also result in another associative hatch. It will clone the entities that makes up the boundaries.
