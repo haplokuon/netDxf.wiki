@@ -36,8 +36,8 @@
 * While loading DXF files, if a TextStyle is found that references a font file that does not have the extension TTF or SHX, it will be substitute by the default "simplex.shx".
 * (fixed) The Arc method PolygonalVertexes now return a List<Vector2> instead of a IEnumerable<Vector2> same as the equivalent method in the Circle, Ellipse, LwPolyline, and Spline classes.
 * (fixed) Error when cloning ShapeStyle objects.
-* (fixed) When reading complex linetypes from a DXF, the original handles were being overwritten.
-* (fixed) Force the writer to use always ASCII encoding for file previous to AutoCad2007. Some encoding code pages defined in the dxf file may cause problems. When using non ASCII characters I recommend to always use AutoCad2007 version or higher they are always saved as UTF-8.
+* (fixed) When reading complex line types from a DXF, the original handles were being overwritten.
+* (fixed) Force the writer to use always ASCII encoding for file previous to AutoCad2007. Some encoding code pages defined in the DXF file may cause problems. When using non ASCII characters I recommend to always use AutoCad2007 version or higher they are always saved as UTF-8.
 * (fixed) The drawing variable HandleSeed is now automatically updated when a new DxfObject is added to the document.
 * (fixed) Formatting architectural units in the LinearUnitFormat class.
 * (fixed) Error in the Attribute Clone method, the attribute definition may be null. It is only possible when loading external DXF files, the attribute constructor will raise an exception in case of a null reference.
