@@ -1,6 +1,6 @@
 ## Change history
 
-[2019/03/06] 
+#### [2019/03/06] 
 * Added Explode method to Insert entity. A few entities might not appear as expected when a non-uniform and/or negative scaling is applied, read the TransformBy method documentation of each entity.
 * Added Explode method to MLine entity. It will convert the actual mline to its Line and Arcs components.
 * Added TransformBy method to EntityObjects, Attributes and AttributeDefinitions classes.
@@ -20,12 +20,13 @@
 * (fixed) Error when cloning an associative Hatch with a polyline as boundary path.
 * (fixed) The method DxfDocument.CheckFileVersion will fail if an invalid $ACADVER value is found in the DXf header.
 
-[2019/02/01]
+#### [2019/02/01]
 * Added properties IsByLayer and IsByBlock to the Linetype class.
 * (fixed) If while reading a DXF the Layer Lineweight value is invalid it will change it to the Default.
 * (fixed) If while reading a DXF the Layer Color value is invalid it will change it to the Default.
 * (fixed) If while reading a DXF the Layer Linetype value is invalid it will change it to Continuous.
 * (fixed) In the TrueTypeFamily method in TextStyle class, the PrivateFontCollection.AddFontFile might also fail if the font is incompatible. Also delete unnecessary check if the file exists.
+
 ### [2.2.1 - 2018/10/17]
 * Improved the MText.PlainText() method to reflect the latest formatting changes.
 * Added MTextParagraphVerticalAlignment enum that controls how fractions, superscripts, subscripts, and characters of different heights are placed in a paragraph line. 
