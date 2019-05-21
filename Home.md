@@ -1,5 +1,53 @@
 ## Change history
 
+#### [2019/05/21]
+* Modify the TextStyle class to use a font file or a font family name plus its font style, but not both.
+* Deleted the property IsTrueType from the TextStyle class.
+* The TextStyle method TrueTypeFontFamilyName is now public static in case it is needed, the constructor does not use it anymore.
+* (fixed) When reading a TextStyle if both the font file and the font extended data information the font style was not applied.
+
+#### [2019/05/08]
+* Deleted a few unnecessary checks when adding an entity to a block, this will improve the process of adding entities to a document and reading a DXF file.
+* Updated the StringEnum class to use generics.
+* Updated the HeaderVariable class to avoid direct access to the known header variables, they must be modified through its properties.
+* (fixed) Error when combining open LwPolylines or Polylines with other entities to create a HatchBoundaryPath.
+
+#### [2019/04/14]
+* Now it is possible to manually add custom header variables to the drawing. When a DXF is loaded all unrecognized header variables will be automatically added as custom header variables to the drawing.
+* Added several methods to the DrawingVariables class to handle custom header variables.
+* Deleted the ExtMax and ExtMin properties from the DrawingVariables class, since those values are not calculated. It is still possible to access them as a custom header variable if the loaded DXF contains them. See sample AddHeaderVariable().
+
+#### [2019/04/07]
+* Added Width property to Text entity it is only applicable if the Alignment is Fit or Aligned.
+* Added MirrText DrawingVariable to the document, it controls whether the text will be mirrored or not when a symmetry is performed.
+* Added the static property DefaultMirrText to the Text and MText entity. It is the equivalent MirrText DrawingVariable used when the entity does not belong to a DxfDocument.
+* Added the static property DefaultInsUnits to the Insert entity. It is the equivalent InsUnits DrawingVariable used when the entity does not belong to a DxfDocument.
+* (fixed) The Text Alignment Fit and Aligned should work properly.
+* Implemented TransformBy method for Viewport entities.
+* Added two new constructors to Viewport class to create rectangular viewports.
+* The Viewport will show the grid by default.
+* When a Leader is removed from a document, the annotation, if exists, will also be removed; although AutoCad does not.
+* (fixed) Adding and removing the clipping boundary of a viewport, when it already belongs to a document, will be automatically add and remove, respectively, the entity from the document.
+* (fixed) Adding and removing the annotation of a leader, when it already belongs to a document, will be automatically add and remove, respectively, the entity from the document.
+* (fixed) When cloning a Viewport the frozen layers were not being cloned.
+* The Tolerance TransformBy method now supports uniform scaling.
+* Added Tolerance TextHeigth property controls the height of the tolerance text overriden the default value defined in its style.
+* Renamed Tolerance Height property to ProjectedToleranceZoneValue.
+* Renamed Tolerance ParseRepresentation method to ParseStringRepresentation.
+* Renamed Tolerance TryParseStringRepresentation method to TryParseStringRepresentation.
+* (fixed) When writing a DXF the Tolerance code 73 is 0 for both Text and MText annotations.
+* (fixed) Issues when making a symmetry of an MText.
+* (fixed) Radial and Diametric dimensions not showing the "R" and "Ø" when no prefix is use in the dimension style.
+* Improved and fixed some issues with the TransformBy methods.
+* (fixed) A few issues when cloning a Tolerance entity.
+* Added properties IsBackward and IsUpsideDown to Attribute and AttributeDefinition objects.
+* The Shape entity Size property now does not allow negative values, rotate it 180 degrees to achieve the same result.
+* The Shape entity WidthFactor property now admits negative numbers.
+* Added properties IsBackward and IsUpsideDown to Text entity.
+* Added property to Matrix3 to access its [row,column] elements by index.
+* (fixed) Avoid the raise of exceptions for some degenerated cases in the MLine.Explode method.
+* (fixed) A few issues with the MLine.Explode method.
+
 #### [2019/03/06] 
 * Added Explode method to Insert entity. A few entities might not appear as expected when a non-uniform and/or negative scaling is applied, read the TransformBy method documentation of each entity.
 * Added Explode method to MLine entity. It will convert the actual mline to its Line and Arcs components.
@@ -48,7 +96,7 @@
 * (fixed) Floating point values must always use the dot as the decimal point when formatting texts for MText entities.
 * (fixed) True color value in the MTextFormattingOptions. The DXF is not consistent in the way it converts a true color to its 24-bit representation; stuff like layer colors follows BGR order, while the color when formatting text uses RGB order.
 
-### [2.2.0 - 2018/7/21]
+### [2.2.0 - 2018/07/21]
 * Updated "netDxf Documentation.chm".
 * Cloning dimension and leader entities will also clone the style overrides, if there are any.
 * Cloning an associative hatch will also result in another associative hatch. It will clone the entities that makes up the boundaries.
@@ -98,7 +146,7 @@
 * (fixed) While reading Angular2LineDimension entities the ArcDefinitionPoint (16,26,36) vector was not saved.
 * (fixed) While reading OrdinateDimension entities the FirstPoint (13,23,33) and SecondPoint (14,24,34) vectors were not saved.
 
-#### [2.1.0 - 2018/6/2]
+#### [2.1.0 - 2018/06/02]
 * Added Shape entity, see Shape() sample.
 * Added ShapeStyle table object, see Shape() sample.
 * Added property SupportFolders to the DxfDocument, see Shape() and ComplexLinetype() sample.
