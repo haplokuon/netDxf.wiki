@@ -1,6 +1,6 @@
 ## Change history
 
-### [2.3.0 - 2018/10/23]
+### [2.3.0 - 2019/10/23]
 * Added Matrix2 struct.
 * Added Matrix4 struct.
 * Added Vector4 struct.
