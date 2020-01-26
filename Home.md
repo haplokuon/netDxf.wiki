@@ -1,5 +1,12 @@
 ## Change history
 
+### [2020/01/26]
+* (fixed) More issues with the transformation of Ellipse arcs.
+
+### [2020/01/07]
+* Misspelling corrections.
+* Renamed LeaderPathType.StraightLineSegements to LeaderPathType.StraightLineSegments
+
 ### [2019/12/30]
 * (fixed) Issue with the start and end angles when performing symmetries in Arc entities:
 * (fixed) Issue with the start and end angles when performing symmetries in Ellipse arc entities:
