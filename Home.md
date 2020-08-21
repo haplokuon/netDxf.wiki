@@ -39,11 +39,11 @@
 * (fixed) The MathHelper methods PointInSegment will consider the start and end points as part of the segment.
 * (fixed) The MathHelper method NormalizeAngle will not round almost zero angles automatically.
 * (fixed) The DimensionStyle FitDimLineInside (DIMSOXD value) was used incorrectly, when it was true is should be false and vice versa.
-* (fixed) When a Block is created form a DxfDocument or DXF file, any Hatch entity that it may contain will have its associative property set to false. This will avoid problems when the same entity its associated to multiple hatches, or when any of any of its paths is defined by the intersection of several entities.
+* (fixed) When a Block is created from a DxfDocument or DXF file, any Hatch entity that it may contain will have its associative property set to false. This will avoid problems when the same entity its associated to multiple hatches, or when any of its paths is defined by the intersection of several entities.
 * (fixed) When cloning (Clone) a Hatch entity its associative property will be set to false, to avoid problems when the same entity its associated to multiple hatches.
 * (fixed) When transforming (TransformBy) a Hatch entity its associative property will be set to false, to avoid problems when the same entity its associated to multiple hatches.
 * (fixed) Fixed a few issues with the tolerances display method in the dimension style and its equivalent override. 
-* (fixed) Issue with LinearDimension entities related to its rotation, when the were loaded from a DXF file.
+* (fixed) Issue with LinearDimension entities related to its rotation, when they were loaded from a DXF file.
 * (fixed) Comment in TextVerticalPlacement property of the DimensionStyle class, the default value is Centered not Above.
 
 ### [2.3.0 - 2019/06/23]
