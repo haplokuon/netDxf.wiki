@@ -1,6 +1,6 @@
 ## Change history
 
-[2020/11/09]
+### [2020/11/09]
 * Added some workarounds for invalid values in buggy DXF files.
 * (fixed) In the ACAD_DICTIONARY info, for the Layer table, a "{" was written instead of "}".
 
