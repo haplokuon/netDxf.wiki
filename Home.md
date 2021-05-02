@@ -1,5 +1,13 @@
 ## Change history
 
+### [2021/05/02]
+* Added netDxf.nuspec file.
+* Ellipses with its major axis smaller than its minor axis are not allowed.
+* Streams with not accessible Position property are not supported.
+* (fixed) LayerState containing a non existent layer will not be added.
+	This behavior differs when the LayerState comes from an external LAS file, in the latter case the non existent layer is added to the document. This is to allow the LAS file to be used layers templates.
+	Additionally if the LayerState points to a non existent linetype, the default "Standard" will be assigned.
+
 ### [2021/03/27]
 * The netDxf library is now licensed under the MIT License.
 * Updated solution file to Visual Studio 2019.
@@ -15,7 +23,6 @@
 * The HeaderVariable DwgCodePage will not be used to load or save DXF files, prior to DxfVersion.AutoCad2007 ASCII encoding will be use and UTF8 for later.
 	It doesn't seems to play any role, open a new issue at GitHub if non-ASCII characters does not show up correctly.
 	This will avoid the use of additional libraries to handle the encoding code pages.
-
 
 ###  [2.4.2 - 2021/03/23]
 * Now the ShapeStyle does not require the SHP file to read the shape information only the SHX must be present.
