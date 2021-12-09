@@ -1,5 +1,31 @@
 ## Change history
 
+### [2021/12/06]
+* Rename Face3d to Face3D.
+* Rename Face3dEdgeFlags to Face3DEdgeFlags.
+* Rename DxfDocument.Entities.Faces3d to DxfDocument.Entities.Faces3D.
+* Rename LwPolyline to Polyline2D.
+* Rename LwPolylineVertex to Polyline2DVertex.
+* Rename EntityType.LwPolyline to EntityType.Polyline2D.
+* Rename DxfDocument.Entities.LwPolylines to DxfDocument.Entities.Polylines2D.
+* Rename Polyline to Polyline3D.
+* Rename EntityType.Polyline to EntityType.Polyline3D.
+* Rename Polyline.ToLwPolyline to Polyline3D.ToPolyline2D.
+* Rename DxfDocument.Entities.Polylines to DxfDocument.Entities.Polylines3D.
+* Rename Spline.ToPolyline to Spline.ToPolyline3D.
+* Rename Spline.ToLwPolyline to Spline.ToPolyline2D.
+* Rename Circle.ToPolyline to Circle.ToPolyline2D.
+* Rename Arc.ToPolyline to Arc.ToPolyline2D.
+* Added the method Transform to the UCS class to transform points from world coordinates (WCS) to local/object coordinates (OCS), and vice versa.
+* Deleted the property Elevation from the UCS class, although it appears as a parameter in the DXF, it is unnecessary. It seems that it does not play any role and it is always zero.
+* Added the property CurrentUCS to the DrawingVariables, that represents the current/active UCS. It encapsulates the the DrawingVariables UcsOrg, UcsXDir, and UcsYDir.
+* Deleted the DrawingVariables UcsOrg, UcsXDir, and UcsYDir.
+* Added the property Description to the Layer class. In the DXF, this information is stored as extended data.
+* The list of control points of the Spline entity will not include duplicate points required to build closed periodic splines, they will be internally handled.
+* The creation method of all splines loaded from a DXF without fit points will be considered as constructed by control points, despite of the value stored in the DXF.
+* The SmoothType (None, Quadratic, or Cubic) can now be set for Polyline2D entity (formerly LwPolyline) and Polyline3D (formerly Polyline).
+* Updated the file "netDxf Documentation.chm".
+
 ### [2021/10/24]
 * The internal blocks that start with "*U" or "*T" can be safely renamed. They are internally created to represent dynamic blocks, arrays, and tables; although the information of those objects is lost when importing the DXF, the block that represent its graphical appearance is imported.
 * PolyfaceMesh vertexes are now a list of Vector3. The additional information that the DXF requires will be generated when the file is saved.
