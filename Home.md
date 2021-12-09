@@ -26,7 +26,7 @@
 * The SmoothType (None, Quadratic, or Cubic) can now be set for Polyline2D entity (formerly LwPolyline) and Polyline3D (formerly Polyline).
 * Updated the file "netDxf Documentation.chm".
 
-### [2021/10/24]
+#### [2021/10/24]
 * The internal blocks that start with "*U" or "*T" can be safely renamed. They are internally created to represent dynamic blocks, arrays, and tables; although the information of those objects is lost when importing the DXF, the block that represent its graphical appearance is imported.
 * PolyfaceMesh vertexes are now a list of Vector3. The additional information that the DXF requires will be generated when the file is saved.
 * Deleted the PolyfaceMeshVertex class, there is no use for it anymore.
@@ -47,7 +47,7 @@
 * (fixed) Workaround for multiline styles with no name in bad formated DXF files.
 * (fixed) The precision argument of the Arc.PolygonalVertexes method represents the number of vertexes genarated not the number of division, as it is the case of similar methods of other entities.
 
-### [2021/09/18]
+#### [2021/09/18]
 * Leader entitities with less than two vertices will be deleted when loading a DXF file.
 * (fixed) Changed the default DxfDocument comment to show that netDxf is licensed under MIT.
 * (fixed) Possible out of range error for the LuPrec header variable when reading a DXF file. Out of range values will default to 4.
@@ -56,10 +56,10 @@
 * (fixed) The default linetype will be given to a layer state if the specified one in the DXF is not found. 
 * (fixed) Complex linetypes assigned to a layer were not properly initialized.
 
-### [2021/06/20]
+#### [2021/06/20]
 * Loading AutoCad2000 (AC1015) or AutoCad2004 (AC1018) DXF files containing non-ASCII characters will work once again. Additionally the Net Standard 2.1 build requires a reference to the external library "System.Text.Encoding.CodePages".
 
-### [2021/05/23]
+#### [2021/05/23]
 * Added two methods to the MathHelper class to transform object 2d coordinates to world coordinates given the entity normal and elevation.
 * Added two methods to the MathHelper class to transform world coordinates to object 2d coordinates given the entity normal, they also return as an out parameter the average Z axis value of the transformed points.
 * Deleted netDxf.nuspec file.
@@ -70,7 +70,7 @@
 	Also a call to the Update method is not done automatically. It is needed to reflect the actual properties and style of the Leader, but there might be special cases when it is needed to have control over it.
 	See "AssignAnnotationToLeader()" sample.
 
-### [2021/05/02]
+#### [2021/05/02]
 * Added netDxf.nuspec file.
 * Ellipses with its major axis smaller than its minor axis are not allowed.
 * Streams with not accessible Position property are not supported.
@@ -78,7 +78,7 @@
 	This behavior differs when the LayerState comes from an external LAS file, in the latter case the non existent layer is added to the document. This is to allow the LAS file to be used layers templates.
 	Additionally if the LayerState points to a non existent linetype, the default "Standard" will be assigned.
 
-### [2021/03/27]
+#### [2021/03/27]
 * The netDxf library is now licensed under the MIT License.
 * Updated solution file to Visual Studio 2019.
 * netDxf targets multiple frameworks, predefined frameworks for Net Framework 4.5, Net Standard 2.1, Net Core 3.1, and NET 5.0.
@@ -94,7 +94,7 @@
 	It doesn't seems to play any role, open a new issue at GitHub if non-ASCII characters does not show up correctly.
 	This will avoid the use of additional libraries to handle the encoding code pages.
 
-###  [2.4.2 - 2021/03/23]
+####  [2.4.2 - 2021/03/23]
 * Now the ShapeStyle does not require the SHP file to read the shape information only the SHX must be present.
 * The Insert Sync method will not modify any value assigned to the attribute Value property.
 * (fixed) A couple errors when writing the style overrides of a dimension to the extended data.
@@ -104,7 +104,7 @@ The MathHelper.NormalizeAngle method will check if the normalized angle is very 
 * (fixed) Error when saving to a file an absolute rotation value of complex linetypes.
 * (fixed) Negative scale values should be allowed in the Insert constructor as it is in the Scale property. Deleted the Insert constructor "public Insert(Block block, Vector3 position, double scale)", change the Scale property instead.
 
-### [2.4.1 - 2020/12/06]
+#### [2.4.1 - 2020/12/06]
 * Added LayerStates accessible trough the Layers.StateManager. For more details see LayerStateManager() sample.
 * Added some workarounds for invalid values in buggy DXF files.
 * Renamed AttributeFlags.Visible to AttributeFlags.None.
@@ -126,7 +126,7 @@ The MathHelper.NormalizeAngle method will check if the normalized angle is very 
 * (fixed) Texts containing commas in any LinetypeTextSegment of a complex linetype.
 * (fixed) LwPolyline.Reverse method when its vertexes have different bulge values.
 
-### [2.4.0 - 2020/08/20]
+#### [2.4.0 - 2020/08/20]
 * Added US Survey Feet, US Survey Inches, US Survey Yards, and US Survey Miles to the DrawingUnits.
 * All classes derived from DxfObject can contain XData (extended data).
 	The TextStyles and ShapeStyles extended data information will be combined into the DXF STYLE table.
@@ -172,7 +172,7 @@ The MathHelper.NormalizeAngle method will check if the normalized angle is very 
 * (fixed) Issue with LinearDimension entities related to its rotation, when they were loaded from a DXF file.
 * (fixed) Comment in TextVerticalPlacement property of the DimensionStyle class, the default value is Centered not Above.
 
-### [2.3.0 - 2019/06/23]
+#### [2.3.0 - 2019/06/23]
 * Added Matrix2 struct.
 * Added Matrix4 struct.
 * Added Vector4 struct.
@@ -244,7 +244,7 @@ The MathHelper.NormalizeAngle method will check if the normalized angle is very 
 * (fixed) When a new element is added to a MLineStyle that already belongs to a document, it was not registering its linetype.
 * Some other minor additions and fixes that probably forgot.
 
-### [2.2.1 - 2018/10/17]
+#### [2.2.1 - 2018/10/17]
 * Improved the MText.PlainText() method to reflect the latest formatting changes.
 * Added MTextParagraphVerticalAlignment enum that controls how fractions, superscripts, subscripts, and characters of different heights are placed in a paragraph line. 
 * Added method WriteFraction() to help adding fractions into the text of a MText entity.
@@ -265,7 +265,7 @@ The MathHelper.NormalizeAngle method will check if the normalized angle is very 
 * (fixed) Floating point values must always use the dot as the decimal point when formatting texts for MText entities.
 * (fixed) True color value in the MTextFormattingOptions. The DXF is not consistent in the way it converts a true color to its 24-bit representation; stuff like layer colors follows BGR order, while the color when formatting text uses RGB order.
 
-### [2.2.0 - 2018/07/21]
+#### [2.2.0 - 2018/07/21]
 * Updated "netDxf Documentation.chm".
 * Cloning dimension and leader entities will also clone the style overrides, if there are any.
 * Cloning an associative hatch will also result in another associative hatch. It will clone the entities that makes up the boundaries.
