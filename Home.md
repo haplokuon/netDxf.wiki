@@ -1,6 +1,6 @@
 ## Change history
 
-### [2021/12/06]
+#### [2021/12/06]
 * Rename Face3d to Face3D.
 * Rename Face3dEdgeFlags to Face3DEdgeFlags.
 * Rename DxfDocument.Entities.Faces3d to DxfDocument.Entities.Faces3D.
