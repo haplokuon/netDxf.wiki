@@ -1,5 +1,14 @@
 ## Change history
 
+#### [2022/04/10]
+* Added CalculateTangent for Quadratic and Cubic Bezier curves.
+* Added PolygonMesh entity. See PolygonMesh() sample.
+* Added the drawing variables SurfU and SurfV.
+* The ellipse properties MajorAxis and MinorAxis are now write only, if you need to change its axis use the new method SetAxis. The major axis must always be greater or equal to the minor axis, given write access independently to them might lead to errors.
+* Deleted the EndSequence object from the Insert entity. It will be created when the DXF file is saved.
+* (fixed) Some issues when reading and writing attributes and attribute definitions, related with the fit and aligned Alignment property.
+* (fixed) Attribute and AttributeDefinition properties IsBackward and IsUpsideDown were not written nor read.
+
 #### [2022/02/13]
 * Cleanup code when reading and writing some dimension style variables and overrides.
 * (fixed) Issue when writing the header variable $DIMAPOST.
