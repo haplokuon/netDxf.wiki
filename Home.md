@@ -1,7 +1,7 @@
 ## Change history
 
 #### [2022/11/02]
-* Fixed a bug in the AciColor.FromHsl method, under certain circumstances the RGB values where not calculated correctly.
+* Fixed a bug in the AciColor.FromHsl method, under certain circumstances the RGB values were not calculated correctly.
 
 #### [2022/11/01]
 * Workaround for bad DXF files that contain polyface with invalid geometry, they will be removed. 
