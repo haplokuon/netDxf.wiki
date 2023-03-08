@@ -1,6 +1,6 @@
 ## Change history
 
-### [2023/03/05]
+#### [2023/03/05]
 * Changed the default target framework 'net45' for 'net48'. The library is compatible will all 4.x net framework versions.
 * Renamed the constant 'NET45' with 'NET4X' in netDxf.csproj. This constant must be applicable when compiling against any net framework 4.x versions.
 * Normalizing a zero vector will return the Zero vector instead of NaN.
