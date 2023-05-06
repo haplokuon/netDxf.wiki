@@ -1,0 +1,43 @@
+# Item Property
+netDxf 3.0.0 Library
+
+Get the item that is being added or removed from the collection.
+
+
+
+## Definition
+**Namespace:** <a href="88bcbf7d-ed5d-0eb8-26b2-0a26e01531eb">netDxf.Collections</a>  
+**Assembly:** netDxf (in netDxf.dll) Version: 3.0.0
+
+**C#**
+``` C#
+public T Item { get; }
+```
+**VB**
+``` VB
+Public ReadOnly Property Item As T
+	Get
+```
+**C++**
+``` C++
+public:
+property T Item {
+	T get ();
+}
+```
+**F#**
+``` F#
+member Item : 'T with get
+```
+
+
+
+#### Property Value
+<a href="2ab2f2e1-ed62-a66c-27a0-00470192c760">T</a>
+
+## See Also
+
+
+#### Reference
+<a href="2ab2f2e1-ed62-a66c-27a0-00470192c760">ObservableCollectionEventArgs(T) Class</a>  
+<a href="88bcbf7d-ed5d-0eb8-26b2-0a26e01531eb">netDxf.Collections Namespace</a>  
