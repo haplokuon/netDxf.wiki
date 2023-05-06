@@ -1,0 +1,92 @@
+﻿<!DOCTYPE html ><html lang="en-US"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><link rel="shortcut icon" href="../icons/favicon.ico" /><link rel="stylesheet" href="../css/bulma.css" /><link rel="stylesheet" href="../css/font-awesome.min.css" /><link rel="stylesheet" href="../css/presentationStyle.css" /><link rel="stylesheet" href="../css/vs.min.css" /><script src="../scripts/jquery-3.5.1.min.js"></script><script src="../scripts/clipboard.min.js"></script><script src="../scripts/highlight.min.js"></script><script src="../scripts/presentationStyle.js"></script><title>MathHelper Class</title><meta name="Title" content="MathHelper" /><meta name="Help.Id" content="T:netDxf.MathHelper" /><meta name="Help.ContentType" content="Reference" /><meta name="container" content="netDxf" /><meta name="guid" content="505226cf-f479-bb9e-9266-7c0fbc7c55ce" /><meta name="Description" content="Utility math functions and constants." /><meta name="tocFile" content="../toc/IDA.xml" /></head><body><div class="fixedLayout"><div id="Header" class="fixedHeader"><div class="pageHeader level mb-0 py-2 px-4"><div id="TitleContainer" class="level-left"><div id="DocumentationTitle" class="level-item">netDxf Class Library Documentation</div></div><div id="LangFilterSearchContainer" class="level-right"><div class="level-item"><div class="dropdown is-hoverable"><div class="dropdown-trigger"><button class="button" aria-haspopup="true" aria-controls="dropdown-menu"><span id="CurrentLanguage"></span><span class="icon is-small"><i class="fa fa-angle-down" aria-hidden="true"></i></span></button></div><div class="dropdown-menu" role="menu"><div id="LanguageSelections" class="dropdown-content"><a class="dropdown-item languageFilterItem" data-languageId="cs">C#</a><a class="dropdown-item languageFilterItem" data-languageId="vb">VB</a><a class="dropdown-item languageFilterItem" data-languageId="cpp">C++</a><a class="dropdown-item languageFilterItem" data-languageId="fs">F#</a></div></div></div></div><div class="level-item"><form id="SearchForm" action="#" onsubmit="TransferToSearchPage(); return false;"><div class="field"><div class="control has-icons-left"><input id="SearchTerms" class="input" type="text" maxlength="200" placeholder="Search" /><span class="icon is-small is-left"><i class="fa fa-search"></i></span><button id="SearchButton" type="submit" class="is-hidden"></button></div></div></form></div></div></div></div><div class="fixedContent"><div id="HeaderPrelimContainer" class="level my-1 px-2"><div id="HeaderTextContainer" class="level-left"><div class="level-item"><span class="has-text-grey-light">netDxf 3.0.0 Library</span></div></div></div><nav class="breadcrumb my-1 px-2 border-bottom" role="navigation"><ul id="TopicBreadcrumbs" /></nav><div class="columns pl-5 pr-5 fixedContent"><div id="ShowHideTOCColumn" class="column is-hidden-tablet"><a id="ShowHideTOC">Show/Hide TOC</a></div><div id="TOCColumn" class="column is-hidden-mobile"><nav class="toc"><ul id="TableOfContents" class="toc-menu" /></nav></div><div id="TopicContent" class="column content is-7"><h1>Math<wbr />Helper Class</h1><div class="summary">
+            Utility math functions and constants.
+            </div><h2 class="quickLinkHeader"><span class="icon toggleSection" tabindex="0"><i class="fa fa-angle-down"></i></span>Definition</h2><div id="IDBSection"><strong>Namespace:</strong> <a href="caff26cf-8838-6dcc-d535-3a9e5e554346.htm">netDxf</a><br /><strong>Assembly:</strong> netDxf (in netDxf.dll) Version: 3.0.0<div class="codeSnippet" data-codeSnippetLanguage="cs"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="keyword">static</span> <span class="keyword">class</span> <span class="identifier">MathHelper</span></code></pre></div></div><div class="codeSnippet is-hidden" data-codeSnippetLanguage="vb"><div class="codeHeader"><span class="codeHeaderTitle">VB</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-vb"><span class="keyword">Public</span> <span class="keyword">NotInheritable</span> <span class="keyword">Class</span> <span class="identifier">MathHelper</span></code></pre></div></div><div class="codeSnippet is-hidden" data-codeSnippetLanguage="cpp"><div class="codeHeader"><span class="codeHeaderTitle">C++</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cpp"><span class="keyword">public</span> <span class="keyword">ref class</span> <span class="identifier">MathHelper</span> <span class="keyword">abstract</span> <span class="keyword">sealed</span></code></pre></div></div><div class="codeSnippet is-hidden" data-codeSnippetLanguage="fs"><div class="codeHeader"><span class="codeHeaderTitle">F#</span><span class="buttons"><button class="button is-small is-light copyCode" title="Copy"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>Copy</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-fs">[&lt;<span class="identifier">AbstractClassAttribute</span>&gt;]
+[&lt;<span class="identifier">SealedAttribute</span>&gt;]
+<span class="keyword">type</span> <span class="identifier">MathHelper</span> = <span class="keyword">class</span> <span class="keyword">end</span></code></pre></div></div><dl class="inheritanceHierarchy"><dt>Inheritance</dt><dd><span class="noLink">Object</span>  <span class="icon is-small"><i class="fa fa-arrow-right"></i></span>  <span class="selflink">MathHelper</span></dd></dl></div><h2 class="quickLinkHeader"><span class="icon toggleSection" tabindex="0"><i class="fa fa-angle-down"></i></span>Properties</h2><div id="IDVEASection"><table id="PropertyList" class="table is-hoverable"><tr><td><a href="7ca759c2-3db6-5262-cc7a-8c09e7032b72.htm">Epsilon</a></td><td>
+            Represents the smallest number used for comparison purposes.
+            </td></tr></table></div><h2 class="quickLinkHeader"><span class="icon toggleSection" tabindex="0"><i class="fa fa-angle-down"></i></span>Methods</h2><div id="IDIEASection"><table id="MethodList" class="table is-hoverable"><tr><td><a href="d15e3ea8-8a4d-d7a1-667c-2114c731c688.htm">ArbitraryAxis</a></td><td>
+            Gets the rotation matrix from the normal vector (extrusion direction) of an entity.
+            </td></tr><tr><td><a href="91f9b317-72de-6d47-fd5d-de4877b14e05.htm">ArcFromBulge</a></td><td>
+            Obtains the data for an arc that has a start point, an end point, and a bulge value.
+            </td></tr><tr><td><a href="dd041105-21fc-d7b8-953e-21e76a498f17.htm">ArcToBulge</a></td><td>
+            Obtains the start point, end point, and bulge value from an arc.
+            </td></tr><tr><td><a href="982b932c-0a91-c86b-2ff0-0e520fe75819.htm">FindIntersection(Vector2, Vector2, Vector2, Vector2)</a></td><td>
+            Calculates the intersection point of two lines.
+            </td></tr><tr><td><a href="e7852db9-c3d9-724f-740d-35b5a221c6fa.htm">FindIntersection(Vector2, Vector2, Vector2, Vector2, Double)</a></td><td>
+            Calculates the intersection point of two lines.
+            </td></tr><tr><td><a href="28545c16-ccac-bc4f-b2ef-25b68e7ae235.htm">IsEqual(Double, Double)</a></td><td>
+            Checks if a number is equal to another.
+            </td></tr><tr><td><a href="daa651d1-9afe-8e0e-6714-0c1b8c33b0f5.htm">IsEqual(Double, Double, Double)</a></td><td>
+            Checks if a number is equal to another.
+            </td></tr><tr><td><a href="89acce4a-4198-dd54-3d7c-4dca1edd1ca0.htm">IsOne(Double)</a></td><td>
+            Checks if a number is close to one.
+            </td></tr><tr><td><a href="9b313db0-d1d7-6360-717c-ab9cc4453bf8.htm">IsOne(Double, Double)</a></td><td>
+            Checks if a number is close to one.
+            </td></tr><tr><td><a href="d03b6a48-a5fc-70be-06d1-b2214a26066a.htm">IsZero(Double)</a></td><td>
+            Checks if a number is close to zero.
+            </td></tr><tr><td><a href="5274d087-c5a0-f7d9-fad4-a5b8e8afccd4.htm">IsZero(Double, Double)</a></td><td>
+            Checks if a number is close to zero.
+            </td></tr><tr><td><a href="fa9bb88c-9f11-24b0-4e56-17af7ed48e38.htm">NormalizeAngle</a></td><td>
+            Normalizes the value of an angle in degrees between [0, 360[.
+            </td></tr><tr><td><a href="7cf263af-759d-5191-0a9c-6d8234614c80.htm">PointInSegment(Vector2, Vector2, Vector2)</a></td><td>
+            Checks if a point is inside a line segment.
+            </td></tr><tr><td><a href="f3695855-d038-3e36-3e99-db06f5398937.htm">PointInSegment(Vector3, Vector3, Vector3)</a></td><td>
+            Checks if a point is inside a line segment.
+            </td></tr><tr><td><a href="3fcf1f10-6ba9-7bd6-6a07-681eec801c2b.htm">PointLineDistance(Vector2, Vector2, Vector2)</a></td><td>
+            Calculates the minimum distance between a point and a line.
+            </td></tr><tr><td><a href="cdbfbc81-be0e-65e5-f296-37b0576c6933.htm">PointLineDistance(Vector3, Vector3, Vector3)</a></td><td>
+            Calculates the minimum distance between a point and a line.
+            </td></tr><tr><td><a href="bc3fb67e-c136-7335-0162-8d72043b61b5.htm">RoundToNearest</a></td><td>
+            Round off a numeric value to the nearest of another value.
+            </td></tr><tr><td><a href="444c1e9a-5710-5555-6595-e06855139a2f.htm">Sign(Double)</a></td><td>
+            Returns a value indicating the sign of a double-precision floating-point number.
+            </td></tr><tr><td><a href="504d8b21-af94-7a5b-80a0-34f390c0dfd7.htm">Sign(Double, Double)</a></td><td>
+            Returns a value indicating the sign of a double-precision floating-point number.
+            </td></tr><tr><td><a href="9225dc57-bbb5-b236-1925-7ca055718425.htm">Transform(IEnumerable<span id="LSTAAB0ACC2_0" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|fs=&lt;'|nu=("></span>Vector2<span id="LSTAAB0ACC2_1" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|fs=&gt;|nu=)"></span>, Vector3, Double)</a></td><td>
+            Transform a 2d point list from object coordinates to world coordinates.
+            </td></tr><tr><td><a href="d0105937-59af-42cc-157a-48b8bbe5b64b.htm">Transform(IEnumerable<span id="LSTAAB0ACC2_2" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|fs=&lt;'|nu=("></span>Vector3<span id="LSTAAB0ACC2_3" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|fs=&gt;|nu=)"></span>, Vector3, Double<span id="LSTAAB0ACC2_4" data-languageSpecificText="cpp=%"></span>)</a></td><td>
+            Transform a 3d point list from world coordinates to object coordinates.
+            </td></tr><tr><td><a href="5f82e67c-b0c9-4bd6-d045-ac3c351131d3.htm">Transform(Vector2, Vector3, Double)</a></td><td>
+            Transform a 2d point from object coordinates to world coordinates.
+            </td></tr><tr><td><a href="732be784-9d80-d60d-494a-ee576f8e22b4.htm">Transform(Vector3, Vector3, Double<span id="LSTAAB0ACC2_5" data-languageSpecificText="cpp=%"></span>)</a></td><td>
+            Transform a 3d point from world coordinates to object coordinates.
+            </td></tr><tr><td><a href="6e5ca892-c02b-e485-2603-0185d18f9818.htm">Transform(IEnumerable<span id="LSTAAB0ACC2_6" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|fs=&lt;'|nu=("></span>Vector2<span id="LSTAAB0ACC2_7" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|fs=&gt;|nu=)"></span>, Double, CoordinateSystem, CoordinateSystem)</a></td><td>
+            Transforms a point list between coordinate systems.
+            </td></tr><tr><td><a href="c283bd27-ca3e-a8c3-ab6c-c385c3f21933.htm">Transform(IEnumerable<span id="LSTAAB0ACC2_8" data-languageSpecificText="cs=&lt;|vb=(Of |cpp=&lt;|fs=&lt;'|nu=("></span>Vector3<span id="LSTAAB0ACC2_9" data-languageSpecificText="cs=&gt;|vb=)|cpp=&gt;|fs=&gt;|nu=)"></span>, Vector3, CoordinateSystem, CoordinateSystem)</a></td><td>
+            Transforms a point list between coordinate systems.
+            </td></tr><tr><td><a href="9d9e8ee2-6528-eab1-c168-5ce231694d3c.htm">Transform(Vector2, Double, CoordinateSystem, CoordinateSystem)</a></td><td>
+            Transforms a point between coordinate systems.
+            </td></tr><tr><td><a href="232285e2-6fc4-13e6-6a9e-c94a6cf6da9b.htm">Transform(Vector3, Vector3, CoordinateSystem, CoordinateSystem)</a></td><td>
+            Transforms a point between coordinate systems.
+            </td></tr></table></div><h2 class="quickLinkHeader"><span class="icon toggleSection" tabindex="0"><i class="fa fa-angle-down"></i></span>Fields</h2><div id="IDAEASection"><table id="FieldList" class="table is-hoverable"><tr><td><a href="1dcfb7e0-107b-0c6a-2d8a-6f96a7cb99f3.htm">DegToGrad</a></td><td>
+            Constant to transform an angle between degrees and gradians.
+            </td></tr><tr><td><a href="39195696-61e5-8702-c872-2d4cb34b48cc.htm">DegToRad</a></td><td>
+            Constant to transform an angle between degrees and radians.
+            </td></tr><tr><td><a href="c4ffea70-566e-1abc-1a8d-77262f3aca8e.htm">GradToDeg</a></td><td>
+            Constant to transform an angle between degrees and gradians.
+            </td></tr><tr><td><a href="8a7a72c9-1f11-22ce-3a66-405e7181fa98.htm">HalfPI</a></td><td>
+            PI/2 (90 degrees)
+            </td></tr><tr><td><a href="99f0d1a3-f96e-4fd5-fde4-1b2b84b74d19.htm">PI</a></td><td>
+            PI (180 degrees)
+            </td></tr><tr><td><a href="7abb9170-4744-7487-ae84-fb006c279509.htm">RadToDeg</a></td><td>
+            Constant to transform an angle between degrees and radians.
+            </td></tr><tr><td><a href="1a20c238-8375-3004-2cea-5c4116034f17.htm">ThreeHalfPI</a></td><td>
+            3*PI/2 (270 degrees)
+            </td></tr><tr><td><a href="0c08db7e-9293-f9a2-674b-88e9f331fdc2.htm">TwoPI</a></td><td>
+            2*PI (360 degrees)
+            </td></tr></table></div><h2 class="quickLinkHeader"><span class="icon toggleSection" tabindex="0"><i class="fa fa-angle-down"></i></span>See Also</h2><div id="seeAlsoSection"><h4>Reference</h4><div><a href="caff26cf-8838-6dcc-d535-3a9e5e554346.htm">netDxf Namespace</a></div></div></div><div id="InThisArticleColumn" class="column is-hidden-mobile"><nav class="menu sticky is-hidden"><p class="menu-label"><strong>In This Article</strong></p><ul id="InThisArticleMenu" class="menu-list"><li><a class="quickLink">Definition</a></li><li><a class="quickLink">Properties</a></li><li><a class="quickLink">Methods</a></li><li><a class="quickLink">Fields</a></li><li><a class="quickLink">See Also</a></li></ul></nav></div></div></div><footer id="PageFooter" class="footer border-top py-3 fixedFooter"><div class="columns"><div class="column">netDxf, Copyright(C) 2019-2023 Daniel Carvajal, licensed under the MIT License 
+				</div><div class="column"> 
+				</div></div></footer></div><script>$(function(){
+SetDefaultLanguage("cs");
+LoadTocFile(null, null);
+InitializeQuickLinks();
+
+$(".toggleSection" ).click(function () {
+    SectionExpandCollapse(this);
+});
+
+$(".toggleSection").keypress(function () {
+    SectionExpandCollapseCheckKey(this, event)
+});
+hljs.highlightAll();
+});</script></body></html>
