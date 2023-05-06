@@ -8,3 +8,4 @@
 - [netDxf.Objects Namespace](9c79d038-70cf-303d-982c-697afa060491)
 - [netDxf.Tables Namespace](50c387f8-367a-5f44-368d-b4096ccb6de6)
 - [netDxf.Units Namespace](eb7fab23-c11c-b7dd-0441-6168f341208c)
+- [ChangeLog](Changelog)
