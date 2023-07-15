@@ -1,5 +1,8 @@
 ## Change history
 
+#### [2023/07/15]
+* (fixed) StackOverflow exception when cloning the extended data associated to an application registry with circular references.
+
 #### [3.0.0 - 2023/06/28]
 
 [2023/06/28]
@@ -25,7 +28,7 @@
 * Added an Arc constructor that takes a start point, an end point, and a bulge value to build the arc.
 * Added the methods MathHelper.ArcFromBulge and MathHelper.ArcToBulge.
 * The offset value for the AlignedDimension entity can now be positive or negative. The first and second reference point will not be swapped depending on the placement of the definition point, instead the sign of the offset will be changed.
-* The offset value for the LinearDimension entity can now be positive or negative. A negative offset is like adding 180บ to the dimension rotation. The first and second reference point will not be swapped depending on the placement of the definition point, instead the sign of the offset will be changed.
+* The offset value for the LinearDimension entity can now be positive or negative. A negative offset is like adding 180ยบ to the dimension rotation. The first and second reference point will not be swapped depending on the placement of the definition point, instead the sign of the offset will be changed.
 * The offset value for the Angular3PointDimension can now be posibive or negative. A negative offset will measure the oposite arc angle. The first and second reference point will not be swapped depending on the placement of the definition point, instead the sign of the offset will be changed.
 * Now it is posible to initialize a HatchBoundaryPath directly from a list of HatchBoundaryPath.Edges.
 * When converting a Polyline2D containing arc segments the precision value defines the number of divisions for a full circle, therefore, the final number of divisions for the arc will depend on the angle of the arc. This way small arcs will have less divisions than larger ones.
@@ -307,7 +310,7 @@ The MathHelper.NormalizeAngle method will check if the normalized angle is very 
 * (fixed) Adding and removing the annotation of a leader, when it already belongs to a document, will be automatically add and remove, respectively, the entity from the document.
 * (fixed) When cloning a Viewport the frozen layers were not being cloned.
 * (fixed) When writing a DXF the Tolerance code 73 is 0 for both Text and MText annotations.
-* (fixed) Radial and Diametric dimensions not showing the "R" and "ุ" when no prefix is use in the dimension style.
+* (fixed) Radial and Diametric dimensions not showing the "R" and "ร" when no prefix is use in the dimension style.
 * (fixed) The MLineStyleElements needs to be ordered from larger to smaller offset values.
 * (fixed) Bug when creating boundary paths for hatches when the normal was not the UnitZ (0,0,1).
 * (fixed) Only a single HatchBoundary.Edge of type Polyline can be used to initialize a hatch boundary, it also must always be closed.
